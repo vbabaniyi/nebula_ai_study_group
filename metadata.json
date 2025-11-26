@@ -1,0 +1,7 @@
+{
+  "name": "Nebula: AI Study Group",
+  "description": "A collaborative, AI-powered study environment for STEM students featuring real-time tutoring, confusion monitoring, and session analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
